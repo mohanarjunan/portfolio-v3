@@ -3,7 +3,6 @@
 ## ❔ About Me
 
  - 🚀 **Software Engineer @ Finsurge Pte. Ltd.** | MCA Graduate 🎓
- - 🕵 **Freelance Developer** | Open to Collaborations
  - 💡 **Full-Stack Innovator** | Building Scalable & Robust Web Apps
  - ☁️ **Cloud & DevOps Enthusiast** | Code. Deploy. Elevate.
  - 🧶 **Crafting Clean, Performant, and Future-Ready Software**
