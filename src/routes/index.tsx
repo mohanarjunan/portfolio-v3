@@ -45,7 +45,7 @@ const projects = [
     stack: ["Java", "Spring Boot", "Murex", "MxOpenConnect", "Apache Camel", "XSLT", "Murex", "Kafka", "Redis", "SSE", "PostgreSQL"],
   },
   {
-    name: "CLOS",
+    name: "CLOS - Corporate Loan Origination Solution",
     category: "DevOps · Banking",
     accent: "text-sky",
     description: "A corporate loan origination solution for banks to manage company loan details.",
@@ -54,7 +54,7 @@ const projects = [
     stack: ["Docker", "Jenkins", "MySQL", "DBA", "Shell Script", "SIT / UAT"],
   },
   {
-    name: "DMS",
+    name: "DMS - Deal Management System",
     category: "DevOps · Capital markets",
     accent: "text-amber",
     description:
@@ -447,10 +447,6 @@ function Portfolio() {
               <a className="action-primary" href="mailto:itsmohanarjunan@gmail.com">
                 <Mail size={16} />
                 Email me
-              </a>
-              <a className="action-secondary" href="mailto:mohan.arjunan@outlook.in">
-                <Mail size={16} />
-                Alt. Email
               </a>
               <a
                 className="action-secondary"
