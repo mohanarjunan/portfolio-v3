@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import {
   ArrowDown,
   ArrowUpRight,
+  Award,
   BriefcaseBusiness,
   Download,
   Github,
@@ -9,6 +10,7 @@ import {
   Linkedin,
   Mail,
   MapPin,
+  Trophy,
 } from "lucide-react";
 
 export const Route = createFileRoute("/")({
@@ -107,6 +109,11 @@ const academicProjects = [
   }
 ];
 
+const hackathons = [
+  { year: "2023", period: "MCA", degree: "MCA", accent: "text-sky" },
+  { year: "2022", period: "BCA", degree: "BCA", accent: "text-accent" },
+];
+
 const skillGroups = [
   {
     label: "Backend engineering",
@@ -180,6 +187,9 @@ function Portfolio() {
             <a className="transition-colors hover:text-foreground" href="#experience">
               Experience
             </a>
+            <a className="transition-colors hover:text-foreground" href="#recognition">
+              Recognition
+            </a>
             <a className="transition-colors hover:text-foreground" href="#work">
               Work
             </a>
@@ -230,6 +240,10 @@ function Portfolio() {
                 <BriefcaseBusiness size={14} className="text-amber" />
                 {experience}+ years in fintech
               </span>
+              <a href="#recognition" className="award-pill">
+                <Award size={14} aria-hidden="true" />
+                Tech Trailblazer 2026
+              </a>
             </div>
           </div>
 
@@ -312,9 +326,61 @@ function Portfolio() {
           </div>
         </section>
 
-        <section id="work" className="scroll-mt-20 border-t border-border/70 py-16">
+        <section id="recognition" className="scroll-mt-20 border-t border-border/70 py-16">
           <SectionHeading
             code="02"
+            codeTitle="Recognition"
+            title="Recognition"
+            subtitle="Acknowledged for impact, ownership, and engineering excellence."
+          />
+          <article className="award-panel mt-10">
+            <div className="award-medal" aria-hidden="true">
+              <Award size={30} strokeWidth={1.5} />
+            </div>
+            <div className="min-w-0">
+              <p className="font-mono text-[11px] uppercase text-amber">
+                Best Performer Award · FinSurge
+              </p>
+              <h3 className="mt-3 font-display text-3xl font-semibold leading-tight sm:text-4xl">
+                Tech Trailblazer <span className="text-amber">2026</span>
+              </h3>
+              <p className="mt-4 max-w-xl text-sm leading-relaxed text-muted-foreground">
+                Recognized by FinSurge as the Tech Trailblazer of the year — the company's best
+                performer award for 2026.
+              </p>
+            </div>
+            <div className="award-date">
+              <p className="font-mono text-[10px] uppercase text-muted-foreground">Awarded</p>
+              <p className="mt-2 font-display text-2xl font-medium">19 Dec</p>
+              <p className="font-mono text-xs text-muted-foreground">2026</p>
+            </div>
+          </article>
+          <div className="mt-5 grid gap-5 md:grid-cols-2">
+            {hackathons.map((win) => (
+              <article className="project-card" key={win.year}>
+                <div className="flex items-start justify-between gap-5">
+                  <div className="min-w-0">
+                    <p className={`font-mono text-[11px] uppercase ${win.accent}`}>
+                      {win.year} · {win.period} · 1st place
+                    </p>
+                    <h3 className="mt-3 font-display text-2xl font-medium">
+                      Hackathon Winner
+                    </h3>
+                  </div>
+                  <Trophy size={22} strokeWidth={1.5} className={`shrink-0 ${win.accent}`} aria-hidden="true" />
+                </div>
+                <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
+                  Took 1st place at a hackathon held at Ayya Nadar Janaki Ammal College during my{" "}
+                  {win.degree}.
+                </p>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section id="work" className="scroll-mt-20 border-t border-border/70 py-16">
+          <SectionHeading
+            code="03"
             codeTitle="Projects"
             title="Projects"
             subtitle="Production systems across market data, banking, and environment automation."
@@ -350,7 +416,7 @@ function Portfolio() {
 
         <section id="work" className="scroll-mt-20 border-t border-border/70 py-16">
           <SectionHeading
-            code="03"
+            code="04"
             codeTitle="Academic"
             title="Academic / Freelance Projects"
             subtitle="Projects build during my academic periods"
@@ -386,7 +452,7 @@ function Portfolio() {
 
         <section id="stack" className="scroll-mt-20 border-t border-border/70 py-16">
           <SectionHeading
-            code="04"
+            code="05"
             codeTitle="Stack"
             title="Technical stack"
             subtitle="A broad toolkit, centered on dependable backend delivery."
@@ -425,7 +491,7 @@ function Portfolio() {
         <section id="contact" className="scroll-mt-20 border-t border-border/70 py-16 sm:py-20">
           <div className="contact-panel">
             <div>
-              <p className="font-mono text-xs uppercase text-accent">05 · Contact</p>
+              <p className="font-mono text-xs uppercase text-accent">06 · Contact</p>
               <h2 className="mt-4 max-w-2xl font-display text-3xl font-semibold leading-tight sm:text-5xl">
                 Let's build reliable systems together.
               </h2>
