@@ -1,0 +1,8 @@
+[
+  { "capability": "code", "source": "github:mohanarjunan/portfolio-v3@main", "outcome": "migrate", "status": "verified", "next_action": null },
+  { "capability": "schema", "source": "none (content was hard-coded)", "outcome": "new tables for positions and achievements", "status": "verified", "next_action": null },
+  { "capability": "records", "source": "hard-coded experience and recognition entries", "outcome": "seeded into the database", "status": "verified", "next_action": null },
+  { "capability": "auth identities", "source": "none", "outcome": "not applicable", "status": "verified", "next_action": null },
+  { "capability": "external providers", "source": "Google Fonts", "outcome": "preserved", "status": "verified", "next_action": null },
+  { "capability": "secrets", "source": "none", "outcome": "ADMIN_PASSCODE and SESSION_SECRET added for the admin page", "status": "verified", "next_action": null }
+]
